@@ -14,15 +14,30 @@ LOYALTY_DISCOUNTS = {
 
 COUPON_RULES = {
     "WELCOME10": {"type": "percent", "value": 0.10, "min_subtotal": 40.0},
+    "BLACKFRIDAY": {"type": "percent", "value": 0.20, "min_subtotal": 80.0},
+    "FREESHIP": {"type": "free_shipping", "value": 0.0, "min_subtotal": 30.0},
 }
 
 COUNTRY_TAX_RATES = {
     "ES": 0.21,
     "FR": 0.20,
+    "DE": 0.19,
+    "UK": 0.20,
+    "US": 0.08,
 }
 
 FREE_SHIPPING_THRESHOLD = 100.0
+GIFT_WRAP_FEE_PER_ITEM = 2.50
+FRAGILE_HANDLING_FEE = 4.00
 
 
 def get_tax_rate(country: str) -> float:
-    return COUNTRY_TAX_RATES.get(country.upper(), 0.21)
+    return COUNTRY_TAX_RATES.get(country.upper(), 0.15)
+
+
+def get_coupon_rule(code: str | None) -> dict | None:
+    if not code:
+        return None
+    return COUPON_RULES.get(code.upper())
+
+# Config revision 01
