@@ -40,4 +40,4 @@ def get_coupon_rule(code: str | None) -> dict | None:
         return None
     return COUPON_RULES.get(code.upper())
 
-# Config revision 01
+# Config revision 03
