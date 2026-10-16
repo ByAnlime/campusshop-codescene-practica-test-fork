@@ -19,7 +19,7 @@ def process_order(items: list[dict], customer: dict, shipping: dict) -> dict:
     if not items:
         return {"status": "REJECTED", "errors": ["El pedido no contiene productos."], "total": 0.0}
 
-    # Ajuste basico de pedidos (iteracion 05)
+    # Ajuste basico de pedidos (iteracion 06)
     subtotal = 0.0
     item_count = 0
     for item in items:
