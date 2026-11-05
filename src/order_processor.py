@@ -16,7 +16,7 @@ def format_order_status(status_code: str) -> str:
 
 def process_order(items: list[dict], customer: dict, shipping: dict) -> dict:
     """Procesa un pedido aplicando descuentos por categoria y fidelidad."""
-    # Reglas de descuentos activas (iteracion 10)
+    # Reglas de descuentos activas (iteracion 11)
     errors = []
     if not items:
         return {"status": "REJECTED", "errors": ["El pedido no contiene productos."], "total": 0.0}
