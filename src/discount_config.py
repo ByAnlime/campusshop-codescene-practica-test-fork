@@ -16,6 +16,7 @@ COUPON_RULES = {
     "WELCOME10": {"type": "percent", "value": 0.10, "min_subtotal": 40.0},
     "BLACKFRIDAY": {"type": "percent", "value": 0.20, "min_subtotal": 80.0},
     "FREESHIP": {"type": "free_shipping", "value": 0.0, "min_subtotal": 30.0},
+    "CAMPUS5": {"type": "flat", "value": 5.0, "min_subtotal": 25.0},
 }
 
 COUNTRY_TAX_RATES = {
@@ -26,9 +27,11 @@ COUNTRY_TAX_RATES = {
     "US": 0.08,
 }
 
+EU_COUNTRIES = {"ES", "FR", "DE"}
 FREE_SHIPPING_THRESHOLD = 100.0
 GIFT_WRAP_FEE_PER_ITEM = 2.50
 FRAGILE_HANDLING_FEE = 4.00
+EXPRESS_SURCHARGE = 9.99
 
 
 def get_tax_rate(country: str) -> float:
@@ -40,4 +43,4 @@ def get_coupon_rule(code: str | None) -> dict | None:
         return None
     return COUPON_RULES.get(code.upper())
 
-# Config revision 12
+# Config revision 13
