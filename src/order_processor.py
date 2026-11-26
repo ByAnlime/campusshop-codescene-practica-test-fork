@@ -118,7 +118,7 @@ def process_order(items: list[dict], customer: dict, shipping: dict) -> dict:
             "status_label": format_order_status("REJECTED"),
         }
 
-    # Bloque 1 (rev 16): Validacion de lineas, calculo de subtotal y descuentos por categoria
+    # Bloque 1 (rev 17): Validacion de lineas, calculo de subtotal y descuentos por categoria
     subtotal = 0.0
     category_discount = 0.0
     total_weight = 0.0
