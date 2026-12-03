@@ -42,5 +42,3 @@ def get_coupon_rule(code: str | None) -> dict | None:
     if not code:
         return None
     return COUPON_RULES.get(code.upper())
-
-# Config revision 16
